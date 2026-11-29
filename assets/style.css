@@ -563,3 +563,7 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .pr-carousel figure { margin: 0; height: 520px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: zoom-in; }
 .pr-carousel img { max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; border-radius: var(--radius); box-shadow: var(--shadow); }
 @media (max-width: 900px) { .pr-carousel .track { grid-auto-columns: 78%; } .pr-carousel figure { height: 480px; } }
+
+/* לוגו תמונה בכותרת */
+.header-row .logo-img img { height: 74px; width: auto; display: block; }
+@media (max-width: 900px) { .header-row .logo-img img { height: 58px; } }
