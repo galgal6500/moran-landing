@@ -550,7 +550,7 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .tech-feature-text h2 { margin-top: 0; }
 .tech-feature-img { margin: 0; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); cursor: zoom-in; }
 .tech-feature-img img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 55% 55%; display: block; }
-@media (max-width: 600px) { .tech-feature { grid-template-columns: 1fr; gap: 14px; } .tech-feature-img { width: 62%; margin: 0 auto; } .tech-feature-img img { aspect-ratio: 3 / 4; object-position: 55% 55%; } }
+@media (max-width: 600px) { .tech-feature { grid-template-columns: 1fr; gap: 14px; } .tech-feature-img { width: 100%; } .tech-feature-img img { aspect-ratio: 2 / 1; object-position: 55% 52%; } }
 .prose ul.center-list { text-align: center; list-style: none; padding: 0; margin-right: 0; }
 .prose ul.center-list li { margin-bottom: 6px; }
 .prose ul.center-list { margin-bottom: 40px; }
