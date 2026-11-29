@@ -521,7 +521,7 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .about-hero { padding-top: 44px; background: #fff; }
 @media (max-width: 900px) { .gallery-carousel .track { grid-auto-columns: 88%; } }
 .step::before { background: var(--taupe); color: var(--dark); }
-.treat-photo img { object-position: 50% 40%; }
+.treat-photo img { object-position: 50% 52%; }
 
 /* שאלות נפוצות – בז' מוקה */
 .faq details { background: var(--taupe); border-color: var(--taupe); }
