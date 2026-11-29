@@ -494,3 +494,10 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .btn-taupe:hover { background: var(--taupe-dark); color: #fff; }
 
 .footer h4.footer-sub { margin-top: 18px; }
+
+/* תחתית – תפריט ויצירת קשר במרכז */
+.footer .cols { grid-template-columns: 1.3fr 1fr 1fr; }
+@media (max-width: 900px) { .footer .cols { grid-template-columns: 1fr; } }
+.footer .cols > div:not(:first-child) { text-align: center; }
+.footer .cols > div:not(:first-child) .social { justify-content: center; }
+.footer .logo span { display: block; margin-top: 2px; }
