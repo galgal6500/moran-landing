@@ -554,5 +554,5 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .prose ul.center-list { text-align: center; list-style: none; padding: 0; margin-right: 0; }
 .prose ul.center-list li { margin-bottom: 6px; }
 .prose ul.center-list { margin-bottom: 40px; }
-.pr-photo img { object-position: 55% 45%; }
-@media (min-width: 901px) { .pr-photo img { object-position: 60% 72%; } }
+.pr-photo img { object-position: 50% 62%; }
+@media (min-width: 901px) { .pr-photo img { object-position: 50% 66%; } }
