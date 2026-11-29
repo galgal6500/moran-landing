@@ -431,3 +431,9 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 /* ===== פלטת שחור-זהב ===== */
 .btn-taupe { color: #141414; }
 .btn-taupe:hover { background: var(--dark); color: var(--taupe); }
+
+/* פתיח – ברוכה הבאה */
+.welcome{max-width:720px;margin:0 auto}
+.welcome .lead{margin:0 auto 14px}
+.welcome-hi{font-weight:500;font-size:1.15rem;color:var(--text);margin:6px 0 14px}
+.welcome-sign{font-weight:500;font-size:1.3rem;color:var(--gold-dark);margin:10px 0 0}
