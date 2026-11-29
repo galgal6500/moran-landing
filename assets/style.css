@@ -478,7 +478,7 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 
 /* המלצות – צילומי הודעות */
 .reviews-carousel .track { align-items: stretch; }
-.review-shot { margin: 0; height: 300px; background: #1C1C1E; border-radius: var(--radius); padding: 12px; box-shadow: var(--shadow); cursor: zoom-in; display: flex; align-items: center; justify-content: center; }
+.review-shot { margin: 0; height: 300px; background: var(--beige); border: 1px solid #EEE7DF; border-radius: var(--radius); padding: 12px; box-shadow: var(--shadow); cursor: zoom-in; display: flex; align-items: center; justify-content: center; }
 .review-shot img { max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; border-radius: 10px; object-fit: contain; }
 @media (max-width: 900px) { .reviews-carousel .track { grid-auto-columns: 86%; } .review-shot { height: 260px; } }
 
