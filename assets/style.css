@@ -501,3 +501,5 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .footer .cols > div:not(:first-child) { text-align: center; }
 .footer .cols > div:not(:first-child) .social { justify-content: center; }
 .footer .logo span { display: block; margin-top: 2px; }
+.contact-details { padding-top: 40px; }
+.contact-details .reveal { max-width: 720px; margin: 0 auto; }
