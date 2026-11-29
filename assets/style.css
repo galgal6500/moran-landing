@@ -437,3 +437,4 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .welcome .lead{margin:0 auto 14px}
 .welcome-hi{font-weight:500;font-size:1.15rem;color:var(--text);margin:6px 0 14px}
 .welcome-sign{font-weight:500;font-size:1.3rem;color:var(--gold-dark);margin:10px 0 0}
+.section-title.title-strong { font-weight: 600; letter-spacing: 1px; }
