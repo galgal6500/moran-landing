@@ -539,3 +539,7 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .tech-list { display: grid; gap: 12px; margin: 16px 0 18px; }
 .tech-list .why-card { box-shadow: var(--shadow); }
 .tech-list .why-card h3 { margin-top: 0; }
+.tech-list .why-card { background: var(--taupe); border-color: var(--taupe); border-right-color: var(--taupe-dark); }
+.tech-list .why-card h3 { color: var(--dark); }
+.tech-list .why-card p { color: #2B2118; }
+.tech-list .why-icon { background: #fff; color: var(--taupe-dark); }
