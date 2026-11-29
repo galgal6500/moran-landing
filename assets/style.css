@@ -1,16 +1,16 @@
 :root {
   --cream: #FFFFFF;
-  --beige: #EDE3D9;
+  --beige: #E3D6C8;
   --taupe: #B89C80;
-  --taupe-dark: #86684F;
+  --taupe-dark: #725741;
   --gold: #B89C80;
-  --gold-dark: #86684F;
+  --gold-dark: #725741;
   --gold-light: #E6DACE;
   --rose: #E8C4C4;
   --rose-deep: #C49898;
   --dark: #141414;
   --text: #2B2B2B;
-  --muted: #655C4D;
+  --muted: #5A5143;
   --white: #fff;
   --radius: 18px;
   --shadow: 0 8px 30px rgba(38, 38, 38, 0.06);
