@@ -470,3 +470,8 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
   .why-card h3 { font-size: 16px; margin-bottom: 2px; }
   .why-card p { font-size: 13.5px; line-height: 1.5; }
 }
+
+/* הקליניקה */
+.clinic-carousel figure { margin: 0; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.clinic-carousel img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; }
+@media (max-width: 900px) { .clinic-carousel .track { grid-auto-columns: 78%; } }
