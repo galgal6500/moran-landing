@@ -535,7 +535,7 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .brow-works .section-title { margin-bottom: 24px; }
 .works-carousel figure { margin: 0; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); cursor: zoom-in; }
 .works-carousel img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 30%; display: block; }
-@media (max-width: 900px) { .works-carousel .track { grid-auto-columns: 78%; } }
+@media (max-width: 900px) { .works-carousel .track { grid-auto-columns: 88%; } }
 .tech-list { display: grid; gap: 12px; margin: 16px 0 18px; }
 .tech-list .why-card { box-shadow: var(--shadow); }
 .tech-list .why-card h3 { margin-top: 0; }
