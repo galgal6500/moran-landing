@@ -514,3 +514,8 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .page-hero .container { text-align: center; }
 .page-hero .lead { margin-left: auto; margin-right: auto; }
 .page-hero .facts, .page-hero .hero-ctas, .page-hero .btns { justify-content: center; }
+
+/* תמונת מורן בראש דף האודות */
+.about-photo { width: 100%; height: 62vh; max-height: 640px; min-height: 360px; overflow: hidden; background: #ddd; }
+.about-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; display: block; }
+.about-hero { padding-top: 44px; background: #fff; }
