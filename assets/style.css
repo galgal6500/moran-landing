@@ -503,3 +503,4 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .footer .logo span { display: block; margin-top: 2px; }
 .contact-details { padding-top: 40px; }
 .contact-details .reveal { max-width: 720px; margin: 0 auto; }
+.section-alt .review-shot { background: var(--white); }
