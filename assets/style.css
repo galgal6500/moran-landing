@@ -449,16 +449,13 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .ba-title .ba-sub { display: block; font-family: 'Heebo', sans-serif; font-size: 15px; font-weight: 500; letter-spacing: 6px; color: var(--muted); margin-top: 10px; }
 .ba-art { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 24px; color: var(--taupe-dark); margin: 0; }
 
-/* למה מורן – כרטיסים בשחור-זהב */
-.why { background: var(--dark); }
-.why .eyebrow { color: var(--gold); }
-.why .section-title { color: #fff; }
-.why .section-title em { color: var(--gold); font-style: normal; }
+/* למה מורן – כרטיסים בצבעי האתר */
+.why { background: var(--beige); }
 .why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
-.why-card { background: #1F1C18; border: 1px solid rgba(197, 161, 90, .35); border-radius: 26px; padding: 34px 22px 30px; text-align: center; box-shadow: 0 10px 28px rgba(0, 0, 0, .35); }
-.why-icon { width: 58px; height: 58px; margin: 0 auto 18px; color: var(--gold); }
+.why-card { background: var(--white); border: 1px solid #EEE7DF; border-radius: 26px; padding: 34px 22px 30px; text-align: center; box-shadow: var(--shadow); }
+.why-icon { width: 58px; height: 58px; margin: 0 auto 18px; color: var(--gold-dark); }
 .why-icon svg { width: 100%; height: 100%; }
-.why-card h3 { color: #fff; font-weight: 400; font-size: 21px; margin-bottom: 14px; }
-.why-card p { color: #D8D0C2; font-size: 16px; line-height: 1.75; margin: 0; }
+.why-card h3 { color: var(--text); font-weight: 500; font-size: 21px; margin-bottom: 14px; }
+.why-card p { color: var(--muted); font-size: 16px; line-height: 1.75; margin: 0; }
 @media (max-width: 1000px) { .why-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .why-grid { gap: 14px; } .why-card { padding: 24px 12px 22px; border-radius: 22px; } .why-icon { width: 46px; height: 46px; margin-bottom: 14px; } .why-card h3 { font-size: 17px; margin-bottom: 10px; } .why-card p { font-size: 14px; line-height: 1.7; } }
