@@ -567,3 +567,10 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 /* לוגו תמונה בכותרת */
 .header-row .logo-img img { height: 74px; width: auto; display: block; }
 @media (max-width: 900px) { .header-row .logo-img img { height: 58px; } }
+
+/* השתלמות – קרוסלת "למה ללמוד אצל מורן" */
+.why-carousel .track { grid-auto-columns: calc((100% - 40px) / 3); align-items: stretch; }
+.why-slide { background: var(--white); border-right: 3px solid var(--gold); border-radius: var(--radius); padding: 26px 22px; box-shadow: var(--shadow); }
+.why-slide h3 { font-size: 19px; margin: 0 0 10px; color: var(--text); }
+.why-slide p { margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.7; }
+@media (max-width: 900px) { .why-carousel .track { grid-auto-columns: 84%; } }
