@@ -543,3 +543,4 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .tech-list .why-card h3 { color: var(--dark); }
 .tech-list .why-card p { color: #2B2118; }
 .tech-list .why-icon { background: #fff; color: var(--taupe-dark); }
+.hr-photo img { object-position: 50% 35%; }
