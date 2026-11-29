@@ -492,3 +492,5 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 /* כפתור בז' מוקה */
 .btn-taupe { background: #B89C80; color: #141414; }
 .btn-taupe:hover { background: #9C8068; color: #fff; }
+
+.footer h4.footer-sub { margin-top: 18px; }
