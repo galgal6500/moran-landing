@@ -481,3 +481,10 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .review-shot { margin: 0; height: 300px; background: #1C1C1E; border-radius: var(--radius); padding: 12px; box-shadow: var(--shadow); cursor: zoom-in; display: flex; align-items: center; justify-content: center; }
 .review-shot img { max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; border-radius: 10px; object-fit: contain; }
 @media (max-width: 900px) { .reviews-carousel .track { grid-auto-columns: 86%; } .review-shot { height: 260px; } }
+
+/* קרוסלת בוגרות */
+.grads-carousel figure { margin: 0; border-radius: 14px; overflow: hidden; cursor: zoom-in; }
+.grads-carousel img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; display: block; }
+.grads-carousel.grads-half .track { grid-auto-columns: calc((100% - 20px) / 2); }
+.grads-carousel.grads-full .track { grid-auto-columns: calc((100% - 60px) / 4); }
+@media (max-width: 900px) { .grads-carousel.grads-half .track, .grads-carousel.grads-full .track { grid-auto-columns: 70%; } }
