@@ -585,3 +585,4 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .footer .cols > div:first-child { text-align: center; }
 .page-hero .btn-reg { padding: 10px 22px; font-size: 15px; }
 .page-hero .btn-reg svg { width: 16px; height: 16px; }
+.footer .cols > div:first-child p { margin-left: auto; margin-right: auto; text-align: center; }
