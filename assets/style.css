@@ -528,4 +528,4 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .faq summary { color: var(--dark); }
 .faq summary::after { color: var(--dark); }
 .faq details p { color: #2B2118; }
-.mb-photo img { object-position: 50% 32%; }
+.mb-photo img { object-position: 50% 60%; }
