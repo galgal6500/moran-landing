@@ -509,3 +509,8 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .cta-band { background: var(--taupe); color: var(--dark); }
 .cta-band h2 { color: var(--dark); }
 .cta-band p { color: #2B2118; }
+
+/* כותרות עמודים פנימיים במרכז */
+.page-hero .container { text-align: center; }
+.page-hero .lead { margin-left: auto; margin-right: auto; }
+.page-hero .facts, .page-hero .hero-ctas, .page-hero .btns { justify-content: center; }
