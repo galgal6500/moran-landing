@@ -544,3 +544,10 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .tech-list .why-card p { color: #2B2118; }
 .tech-list .why-icon { background: #fff; color: var(--taupe-dark); }
 .hr-photo img { object-position: 50% 35%; }
+
+/* היפראליזם – תמונה ליד "מה מיוחד בטכניקה" */
+.tech-feature { display: grid; grid-template-columns: 1fr 170px; gap: 22px; align-items: center; margin: 8px 0; }
+.tech-feature-text h2 { margin-top: 0; }
+.tech-feature-img { margin: 0; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); cursor: zoom-in; }
+.tech-feature-img img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 55% 55%; display: block; }
+@media (max-width: 600px) { .tech-feature { grid-template-columns: 1fr; gap: 14px; } .tech-feature-img img { aspect-ratio: 4 / 3; object-position: 55% 55%; } }
