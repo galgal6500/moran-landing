@@ -443,3 +443,8 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .ba-carousel figure { border-radius: var(--radius); overflow: hidden; background: var(--white); box-shadow: var(--shadow); cursor: zoom-in; margin: 0; }
 .ba-carousel img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
 .ba-carousel figcaption { padding: 10px 14px; font-size: 14px; color: var(--muted); }
+
+/* כותרת לפני ואחרי באנגלית */
+.ba-title { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; }
+.ba-title .ba-sub { display: block; font-family: 'Heebo', sans-serif; font-size: 15px; font-weight: 500; letter-spacing: 6px; color: var(--muted); margin-top: 10px; }
+.ba-art { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 24px; color: var(--taupe-dark); margin: 0; }
