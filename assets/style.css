@@ -438,3 +438,8 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .welcome-hi{font-weight:500;font-size:1.15rem;color:var(--text);margin:6px 0 14px}
 .welcome-sign{font-weight:500;font-size:1.3rem;color:var(--gold-dark);margin:10px 0 0}
 .section-title.title-strong { font-weight: 600; letter-spacing: 1px; }
+
+/* קרוסלת לפני ואחרי */
+.ba-carousel figure { border-radius: var(--radius); overflow: hidden; background: var(--white); box-shadow: var(--shadow); cursor: zoom-in; margin: 0; }
+.ba-carousel img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
+.ba-carousel figcaption { padding: 10px 14px; font-size: 14px; color: var(--muted); }

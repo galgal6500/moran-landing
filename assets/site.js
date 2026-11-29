@@ -80,7 +80,7 @@ lb.innerHTML = '<img alt="">';
 document.body.appendChild(lb);
 lb.addEventListener("click", () => lb.classList.remove("open"));
 document.addEventListener("keydown", e => { if (e.key === "Escape") lb.classList.remove("open"); });
-document.querySelectorAll(".ba-grid figure img, .grads img").forEach(img => {
+document.querySelectorAll(".ba-grid figure img, .ba-carousel figure img, .grads img").forEach(img => {
   img.addEventListener("click", () => { lb.querySelector("img").src = img.src; lb.classList.add("open"); });
 });
 
