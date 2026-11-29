@@ -529,3 +529,10 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .faq summary::after { color: var(--dark); }
 .faq details p { color: #2B2118; }
 .mb-photo img { object-position: 50% 60%; }
+
+/* עבודות עיצוב גבות */
+.brow-works { margin-top: 56px; }
+.brow-works .section-title { margin-bottom: 24px; }
+.works-carousel figure { margin: 0; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); cursor: zoom-in; }
+.works-carousel img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 30%; display: block; }
+@media (max-width: 900px) { .works-carousel .track { grid-auto-columns: 78%; } }
