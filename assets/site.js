@@ -92,6 +92,7 @@ if (form) {
     const f = new FormData(form);
     const lines = [
       `היי מורן, אני ${f.get("name") || ""} 🌸`,
+      f.get("phone") ? `טלפון: ${f.get("phone")}` : "",
       f.get("service") ? `מתעניינת ב: ${f.get("service")}` : "",
       f.get("when") ? `מתי נוח לי: ${f.get("when")}` : "",
       f.get("message") || "",

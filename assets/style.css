@@ -488,3 +488,7 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .grads-carousel.grads-half .track { grid-auto-columns: calc((100% - 20px) / 2); }
 .grads-carousel.grads-full .track { grid-auto-columns: calc((100% - 60px) / 4); }
 @media (max-width: 900px) { .grads-carousel.grads-half .track, .grads-carousel.grads-full .track { grid-auto-columns: 70%; } }
+
+/* כפתור בז' מוקה */
+.btn-taupe { background: #B89C80; color: #141414; }
+.btn-taupe:hover { background: #9C8068; color: #fff; }
