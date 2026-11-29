@@ -520,3 +520,4 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .about-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 26%; display: block; }
 .about-hero { padding-top: 44px; background: #fff; }
 @media (max-width: 900px) { .gallery-carousel .track { grid-auto-columns: 88%; } }
+.step::before { background: var(--taupe); color: var(--dark); }
