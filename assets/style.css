@@ -574,3 +574,7 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .why-slide h3 { font-size: 19px; margin: 0 0 10px; color: var(--text); }
 .why-slide p { margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.7; }
 @media (max-width: 900px) { .why-carousel .track { grid-auto-columns: 84%; } }
+
+/* גלריה – הצצה לקליניקה */
+.clinic-video { max-width: 420px; margin: 0 auto; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); background: #000; }
+.clinic-video video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block; }
