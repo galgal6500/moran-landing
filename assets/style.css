@@ -684,3 +684,10 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .kit-dark { padding: 62px 0 52px; }
 .kit-dark .kit-list li { padding: 6px 0; }
 .kit-dark .kit-intro { margin-bottom: 22px; }
+/* גובה זהה לשני הקורסים */
+.kit-section { padding: 62px 0 52px; }
+.kit-section .kit-list li { padding: 6px 0; }
+.kit-section .kit-list li.kit-cert { padding-top: 14px; }
+.kit-section .kit-intro { margin-bottom: 22px; }
+@media (max-width: 600px) { .kit-section .kit-list li { font-size: 14px; } .kit-section .kit-list svg { flex-basis: 30px; width: 30px; height: 30px; } }
+@media (max-width: 600px) { .kit-section { min-height: 660px; display: flex; align-items: center; } .kit-section .kit-inner { width: 100%; } }
