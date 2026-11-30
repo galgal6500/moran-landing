@@ -645,3 +645,22 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 /* דפי קורסים: טקסט הפתיחה מרוכז יותר */
 .course-hero .lead { max-width: 760px; font-size: 17px; line-height: 1.55; margin-bottom: 10px; }
 @media (max-width: 600px) { .course-hero .lead { font-size: 16px; line-height: 1.5; } .course-hero .container { padding-left: 14px; padding-right: 14px; } }
+
+/* מה מקבלות בקורס: תמונה ברקע + רשימה עם אייקונים */
+.kit-section { position: relative; overflow: hidden; color: #fff; padding: 80px 0 70px; }
+.kit-bg { position: absolute; inset: 0; z-index: 0; }
+.kit-bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block; }
+.kit-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(40,30,22,.55) 0%, rgba(40,30,22,.72) 45%, rgba(40,30,22,.82) 100%); }
+.kit-inner { position: relative; z-index: 1; max-width: 760px; text-align: center; }
+.kit-label { display: inline-block; font-size: 13px; letter-spacing: .3em; color: var(--gold-light); margin-bottom: 8px; }
+.kit-inner h2 { color: #fff; font-size: clamp(30px, 5vw, 42px); margin: 0 0 10px; }
+.kit-intro { color: rgba(255,255,255,.88); font-size: 17px; margin: 0 0 30px; }
+.kit-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 26px; text-align: right; }
+.kit-list li { display: flex; align-items: center; gap: 12px; padding: 13px 0; border-bottom: 1px solid rgba(230,218,206,.28); font-size: 16px; line-height: 1.35; }
+.kit-list svg { flex: 0 0 38px; width: 38px; height: 38px; padding: 8px; border: 1px solid rgba(230,218,206,.7); border-radius: 50%; fill: none; stroke: var(--gold-light); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 600px) { .kit-list { gap: 0 14px; } .kit-list li { font-size: 14.5px; gap: 9px; } .kit-list svg { flex-basis: 32px; width: 32px; height: 32px; padding: 6px; } }
+.kit-bg::after { background: linear-gradient(180deg, rgba(40,30,22,.45) 0%, rgba(40,30,22,.66) 45%, rgba(40,30,22,.8) 100%); z-index: 2; }
+@media (min-width: 901px) {
+  .kit-bg::before { content: ""; position: absolute; inset: -40px; background: var(--kit) center / cover; filter: blur(28px); z-index: 0; }
+  .kit-bg img { position: relative; z-index: 1; object-fit: contain; }
+}
