@@ -112,7 +112,7 @@ document.querySelectorAll("[data-carousel]").forEach(c => {
   c.querySelector(".next")?.addEventListener("click", () => track.scrollBy({ left: -step() }));
   // ריצה אוטומטית הצידה (data-autoplay)
   if (c.dataset.autoplay !== "off") {
-    const delay = parseInt(c.dataset.autoplay, 10) || (c.classList.contains("why-carousel") ? 4500 : 3000);
+    const delay = parseInt(c.dataset.autoplay, 10) || (c.classList.contains("why-carousel") ? 4500 : 2000);
     let pausedUntil = 0;
     const pause = () => { pausedUntil = Date.now() + 6000; };
     ["pointerdown", "touchstart", "wheel", "keydown"].forEach(ev => track.addEventListener(ev, pause, { passive: true }));
