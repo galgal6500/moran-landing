@@ -643,5 +643,5 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .tl-cap .tl-title { color: #fff; margin: 0; font-size: 25px; line-height: 1.25; }
 .tl-dot { top: 0; }
 /* דפי קורסים: טקסט הפתיחה מרוכז יותר */
-.course-hero .lead { max-width: 560px; font-size: 17px; line-height: 1.75; }
-@media (max-width: 600px) { .course-hero .lead { padding: 0 18px; font-size: 16px; } }
+.course-hero .lead { max-width: 760px; font-size: 17px; line-height: 1.55; margin-bottom: 10px; }
+@media (max-width: 600px) { .course-hero .lead { font-size: 16px; line-height: 1.5; } .course-hero .container { padding-left: 14px; padding-right: 14px; } }
