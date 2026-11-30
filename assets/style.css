@@ -665,11 +665,3 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
   .kit-bg img { position: relative; z-index: 1; object-fit: contain; }
 }
 
-/* למה ללמוד אצל מורן: אייקון, מספר ומעבר עדין */
-.why-slide { position: relative; overflow: hidden; border-right: 0; border-radius: 22px; padding: 30px 24px 28px; background: linear-gradient(160deg, #fff 55%, #F6F0EA); }
-.why-slide::after { content: ""; position: absolute; inset: auto 0 0 0; height: 4px; background: linear-gradient(90deg, var(--gold-light), var(--taupe), var(--gold-light)); }
-.why-num { position: absolute; top: 10px; left: 18px; font-family: "Cormorant Garamond", serif; font-size: 64px; line-height: 1; color: rgba(184,156,128,.22); font-weight: 600; }
-.why-ic { display: flex; align-items: center; justify-content: center; width: 54px; height: 54px; border-radius: 50%; background: var(--taupe-dark); margin-bottom: 16px; box-shadow: 0 8px 18px rgba(102,76,56,.25); }
-.why-ic svg { width: 26px; height: 26px; fill: none; stroke: #F6EDE4; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-.why-slide h3 { position: relative; padding-bottom: 12px; margin-bottom: 12px; }
-.why-slide h3::after { content: ""; position: absolute; right: 0; bottom: 0; width: 38px; height: 2px; background: var(--taupe); }
