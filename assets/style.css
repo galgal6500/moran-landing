@@ -676,3 +676,5 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .why-slide { padding: 26px 16px 22px; }
 .why-slide p { font-size: 15px; line-height: 1.55; }
 @media (max-width: 900px) { .why-carousel .track { grid-auto-columns: 90%; } .why-slide { padding: 26px 14px 22px; } }
+.kit-list li.kit-cert { grid-column: 1 / -1; justify-content: center; border-bottom: 0; color: var(--gold-light); font-weight: 600; }
+.kit-dark .kit-bg::after { background: linear-gradient(180deg, rgba(40,30,22,.6) 0%, rgba(40,30,22,.76) 45%, rgba(40,30,22,.86) 100%); }
