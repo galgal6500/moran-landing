@@ -696,3 +696,4 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .kit-section:not(.kit-dark) .kit-intro { margin-bottom: 30px; }
 .kit-section:not(.kit-dark) .kit-list li { padding: 13px 0; }
 @media (max-width: 600px) { .kit-section { min-height: 706px; } }
+@media (max-width: 600px) { .kit-dark { min-height: 660px; } }
