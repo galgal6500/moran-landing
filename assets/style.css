@@ -602,7 +602,7 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .cc-photo img { object-position: 50% 6%; }
 .cm-photo img { object-position: 50% 30%; }
 .cr-photo img { object-position: 50% 50%; }
-.ca-photo img { object-position: 50% 14%; }
+.ca-photo img { object-position: 50% 32%; }
 .cb-photo img { object-position: 50% 36%; }
 @media (min-width: 901px) {
   .course-photo { position: relative; height: min(72vh, 640px); max-height: none; background: #1E1E1E; display: flex; justify-content: center; }
