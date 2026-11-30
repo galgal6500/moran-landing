@@ -595,3 +595,4 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .get-box { background: var(--taupe); border-radius: var(--radius); padding: 26px 24px; box-shadow: var(--shadow); }
 .get-box h2 { color: var(--dark); }
 .get-box p { color: #2B2118; margin: 0; }
+.note-plain { margin: 22px 0 0; color: var(--muted); font-size: 15.5px; text-align: center; }
