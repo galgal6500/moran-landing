@@ -613,3 +613,11 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 
 /* דף כל הקורסים: כרטיסים בבז׳ */
 .course-card { background: var(--beige); border-color: var(--beige); }
+
+/* סרטוני בוגרות בקרוסלה */
+.grads-carousel .video-slide { position: relative; cursor: default; background: #1E1E1E; }
+.grads-carousel .video-slide video { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; }
+.vid-sound { position: absolute; top: 12px; left: 12px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(0,0,0,.55); color: #fff; font-size: 20px; line-height: 44px; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.vid-sound .on { display: none; }
+.vid-sound[aria-pressed="true"] .on { display: inline; }
+.vid-sound[aria-pressed="true"] .off { display: none; }

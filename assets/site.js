@@ -118,13 +118,28 @@ document.querySelectorAll("[data-carousel]").forEach(c => {
     ["pointerdown", "touchstart", "wheel", "keydown"].forEach(ev => track.addEventListener(ev, pause, { passive: true }));
     c.querySelectorAll(".car-btn").forEach(b => b.addEventListener("click", pause));
     setInterval(() => {
-      if (Date.now() < pausedUntil || document.hidden) return;
+      if (Date.now() < pausedUntil || document.hidden || c.dataset.hold) return;
       if (document.documentElement.classList.contains("a11y-still") || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
       const atEnd = Math.abs(track.scrollLeft) + track.clientWidth >= track.scrollWidth - 8;
       if (atEnd) track.scrollTo({ left: 0, behavior: "smooth" });
       else track.scrollBy({ left: -step(), behavior: "smooth" });
     }, delay);
   }
+});
+
+// סרטונים בקרוסלה: כפתור קול
+document.querySelectorAll(".video-slide").forEach(fig => {
+  const v = fig.querySelector("video"), b = fig.querySelector(".vid-sound");
+  const car = fig.closest("[data-carousel]");
+  b?.addEventListener("click", e => {
+    e.stopPropagation();
+    const turnOn = v.muted;
+    document.querySelectorAll(".video-slide video").forEach(o => { if (o !== v) { o.muted = true; o.closest(".video-slide").querySelector(".vid-sound")?.setAttribute("aria-pressed", "false"); } });
+    v.muted = !turnOn; if (turnOn) { v.currentTime = 0; v.play().catch(() => {}); }
+    b.setAttribute("aria-pressed", turnOn ? "true" : "false");
+    b.setAttribute("aria-label", turnOn ? "השתקת קול" : "הפעלת קול");
+    if (car) { if (turnOn) car.dataset.hold = "1"; else delete car.dataset.hold; }
+  });
 });
 
 // ===== תפריט נגישות =====
