@@ -776,3 +776,5 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .shop-pickup { font-size: 13px; padding: 5px 14px; margin-top: 6px; }
 .shop-title { font-size: clamp(52px, 15vw, 80px) !important; }
 .shop-pickup { font-size: 12px !important; padding: 4px 12px !important; }
+/* הסתרת כפתור ה-▶ של האייפון בסרטוני רקע */
+.hero-video::-webkit-media-controls, .hero-extra::-webkit-media-controls, .hero-video::-webkit-media-controls-start-playback-button, .hero-extra::-webkit-media-controls-start-playback-button { display: none !important; -webkit-appearance: none; }

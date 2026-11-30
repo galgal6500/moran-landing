@@ -43,6 +43,14 @@ if (heroVideo) {
     v.preload = "auto"; v.load();
   });
   if (still()) setPaused(true);
+  // גיבוי: אם הטלפון חסם הפעלה אוטומטית (מצב חיסכון בסוללה) – מפעילים במגע/גלילה הראשונים
+  const kick = () => {
+    if (still() || (vToggle && vToggle.classList.contains("paused"))) return;
+    allVids().forEach(v => { if (v.paused) v.play().catch(() => {}); });
+    document.querySelectorAll(".video-slide video, .clinic-video").forEach(v => { if (v.paused && v.autoplay) v.play().catch(() => {}); });
+  };
+  ["touchstart", "pointerdown", "scroll", "keydown"].forEach(ev => window.addEventListener(ev, kick, { passive: true, once: true }));
+  setTimeout(() => { if (heroVideo.paused) heroVideo.play().catch(() => {}); }, 600);
   new MutationObserver(() => { if (still()) setPaused(true); }).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
 }
 
