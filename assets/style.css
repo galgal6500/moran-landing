@@ -697,3 +697,6 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .kit-section:not(.kit-dark) .kit-list li { padding: 13px 0; }
 @media (max-width: 600px) { .kit-section { min-height: 706px; } }
 @media (max-width: 600px) { .kit-dark { min-height: 660px; } }
+/* ציר מפגשים – שורות טקסט ארוכות */
+.timeline-wide .tl-item p { font-size: 15.5px; line-height: 1.6; }
+@media (max-width: 600px) { .timeline-wide { padding-right: 46px; } .timeline-wide::before { right: 17px; } .timeline-wide .tl-dot { right: -46px; width: 36px; height: 36px; font-size: 17px; } .timeline-wide .tl-item p { font-size: 15px; } }
