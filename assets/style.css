@@ -600,7 +600,7 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 /* תמונות בראש דפי הקורסים */
 .course-photo .cp-blur { display: none; }
 .cc-photo img { object-position: 50% 40%; }
-.cm-photo img { object-position: 50% 30%; }
+.cm-photo img { object-position: 50% 16%; }
 .cr-photo img { object-position: 50% 50%; }
 .ca-photo img { object-position: 50% 32%; }
 .cb-photo img { object-position: 50% 36%; }
