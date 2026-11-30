@@ -665,3 +665,11 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
   .kit-bg img { position: relative; z-index: 1; object-fit: contain; }
 }
 
+
+/* למה ללמוד אצל מורן: מסגרת עדינה עם קישוט */
+.why-head { white-space: nowrap; font-size: clamp(24px, 6.6vw, 44px); }
+.why-slide { position: relative; border-right: 0; border-radius: 6px; background: #fff; padding: 28px 18px 24px; text-align: center; }
+.why-slide::before { content: ""; position: absolute; inset: 8px; border: 1px solid var(--taupe); border-radius: 3px; pointer-events: none; }
+.why-slide h3 { color: var(--taupe-dark); font-size: 19px; margin: 0 0 4px; }
+.why-slide h3::after { content: "◆"; display: block; width: 120px; margin: 9px auto 4px; font-size: 10px; color: var(--taupe); background: linear-gradient(var(--taupe), var(--taupe)) left center / 38% 1px no-repeat, linear-gradient(var(--taupe), var(--taupe)) right center / 38% 1px no-repeat; }
+.why-slide p { text-align: center; font-size: 15.5px; line-height: 1.6; }
