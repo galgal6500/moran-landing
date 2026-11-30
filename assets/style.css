@@ -740,3 +740,22 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .about-story h2 { display: inline-block; position: relative; padding: 0 6px; margin-top: 34px; z-index: 0; }
 .about-story h2:first-child { margin-top: 0; }
 .about-story h2::after { content: ""; position: absolute; right: 0; left: 0; bottom: .08em; height: .42em; background: var(--beige); border-radius: 4px; z-index: -1; }
+
+/* חנות */
+.shop-pickup { display: inline-block; margin-top: 14px; background: var(--taupe-dark); color: #fff; padding: 8px 18px; border-radius: 999px; font-size: 15px; }
+.shop-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.shop-card { background: #fff; border: 1px solid #EEE7DF; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; }
+.shop-img { position: relative; aspect-ratio: 1 / 1; background: linear-gradient(160deg, var(--gold-light), var(--beige)); display: flex; align-items: center; justify-content: center; }
+.shop-img img { width: 100%; height: 100%; object-fit: cover; }
+.shop-img svg { width: 64px; height: 64px; fill: none; stroke: var(--taupe-dark); stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
+.shop-red svg { stroke: #A44A3F; }
+.shop-ph { position: absolute; bottom: 10px; font-size: 12px; color: var(--taupe-dark); opacity: .7; }
+.shop-body { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; }
+.shop-body h3 { font-size: 19px; margin: 0 0 6px; }
+.shop-desc { color: var(--muted); font-size: 14.5px; line-height: 1.55; margin: 0 0 14px; }
+.shop-row { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.shop-price { font-size: 20px; font-weight: 600; color: var(--taupe-dark); }
+.shop-btn { padding: 10px 16px; font-size: 14.5px; }
+@media (max-width: 900px) { .shop-grid { grid-template-columns: 1fr 1fr; gap: 14px; } .shop-row { flex-direction: column; align-items: stretch; } .shop-btn { text-align: center; } .shop-body h3 { font-size: 17px; } }
+.shop-btn { white-space: nowrap; padding: 9px 14px; }
+@media (max-width: 900px) { .shop-btn { padding: 9px 10px; } }
