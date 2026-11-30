@@ -691,3 +691,8 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .kit-section .kit-intro { margin-bottom: 22px; }
 @media (max-width: 600px) { .kit-section .kit-list li { font-size: 14px; } .kit-section .kit-list svg { flex-basis: 30px; width: 30px; height: 30px; } }
 @media (max-width: 600px) { .kit-section { min-height: 660px; display: flex; align-items: center; } .kit-section .kit-inner { width: 100%; } }
+/* עיצוב גבות: מרווחים כמו בגרסה הראשונה כדי שהפנים לא יוסתרו */
+.kit-section:not(.kit-dark) { padding: 80px 0 70px; }
+.kit-section:not(.kit-dark) .kit-intro { margin-bottom: 30px; }
+.kit-section:not(.kit-dark) .kit-list li { padding: 13px 0; }
+@media (max-width: 600px) { .kit-section { min-height: 706px; } }
