@@ -704,3 +704,14 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .timeline-wide .tl-cap { padding-top: 50px; padding-bottom: 14px; }
 /* הערה מודגשת בבז׳ */
 .note-beige { background: var(--beige); color: var(--taupe-dark); border-radius: 18px; padding: 18px 22px; margin: 10px auto 0; max-width: 760px; font-weight: 500; box-shadow: 0 6px 18px rgba(102,76,56,.12); }
+
+/* רימובר: מבנה הקורס על תמונה מוחשכת */
+.struct-bg { position: relative; overflow: hidden; color: #fff; }
+.struct-bg .kit-bg::after { background: linear-gradient(180deg, rgba(40,30,22,.72), rgba(40,30,22,.82)); }
+.struct-inner { position: relative; z-index: 1; }
+.struct-bg .section-title, .struct-bg .section-title .gold { color: #fff; }
+.struct-bg .section-title .gold { color: var(--gold-light); }
+.struct-bg .lead { color: rgba(255,255,255,.85); }
+.struct-bg .step b { color: #fff; }
+.struct-bg .step > div { color: rgba(255,255,255,.88); }
+.struct-bg .step::before { background: var(--gold-light); color: var(--taupe-dark); }
