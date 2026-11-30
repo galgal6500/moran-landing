@@ -719,3 +719,19 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 @media (max-width: 600px) { .kit-short { min-height: 560px; } .kit-short .kit-list li { font-size: 15.5px; } }
 @media (max-width: 600px) { .kit-short { min-height: 640px; align-items: flex-end; padding-bottom: 36px; } }
 .kit-short .kit-bg::after { background: linear-gradient(180deg, rgba(40,30,22,.15) 0%, rgba(40,30,22,.45) 40%, rgba(40,30,22,.85) 70%, rgba(40,30,22,.9) 100%); }
+
+/* דף הבית: כרטיסי טיפולים קומפקטיים במובייל */
+@media (max-width: 600px) {
+  .treat-grid { gap: 14px; }
+  .treat-grid .card { padding: 20px 20px 18px; border-radius: 18px; }
+  .treat-grid .card .icon { width: 42px; height: 42px; font-size: 19px; margin-bottom: 10px; }
+  .treat-grid .card h3 { font-size: 20px; margin-bottom: 6px; }
+  .treat-grid .card p { font-size: 15px; line-height: 1.55; margin-bottom: 8px; }
+  .treat-grid .card .more { font-size: 15px; }
+}
+@media (max-width: 600px) {
+  .treat-grid .card .more { padding-top: 4px; }
+  .treat-grid .card p { margin-bottom: 4px; }
+  .treat-grid .card { padding: 18px 18px 16px; }
+  .treat-grid .card h3 { line-height: 1.3; }
+}
