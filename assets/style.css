@@ -636,3 +636,9 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .tl-photo { border-radius: 4px 40px 4px 40px; overflow: hidden; margin-bottom: 18px; }
 .tl-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
 .tl-item p { color: var(--muted); line-height: 1.85; margin: 0 0 10px; }
+/* כותרת המפגש על התמונה */
+.tl-photo { position: relative; }
+.tl-cap { position: absolute; inset: auto 0 0 0; padding: 70px 22px 20px; background: linear-gradient(to top, rgba(30,24,18,.78), rgba(30,24,18,.35) 60%, transparent); }
+.tl-cap .tl-label { color: #E6DACE; margin: 0 0 4px; }
+.tl-cap .tl-title { color: #fff; margin: 0; font-size: 25px; line-height: 1.25; }
+.tl-dot { top: 0; }
