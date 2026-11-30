@@ -765,3 +765,10 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .shop-sep { color: var(--beige); margin: 0 2px; }
 .shop-price-2 { display: flex; flex-direction: column; gap: 2px; line-height: 1.25; }
 .shop-price-2 small { display: inline-block; min-width: 46px; }
+/* חנות: טקסט פחות צר בכרטיסים */
+@media (max-width: 900px) {
+  .shop-grid { gap: 10px; }
+  .shop-body { padding: 12px 10px 14px; }
+  .shop-desc { font-size: 13.5px; line-height: 1.5; }
+  .shop-body h3 { font-size: 16.5px; }
+}
