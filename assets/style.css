@@ -592,3 +592,6 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .meeting h2 { font-size: 26px; margin: 0 0 12px; }
 .meeting p { color: var(--muted); line-height: 1.8; margin: 0 0 10px; }
 .page-hero .lead + .lead { margin-top: 12px; }
+.get-box { background: var(--taupe); border-radius: var(--radius); padding: 26px 24px; box-shadow: var(--shadow); }
+.get-box h2 { color: var(--dark); }
+.get-box p { color: #2B2118; margin: 0; }
