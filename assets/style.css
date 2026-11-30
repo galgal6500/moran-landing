@@ -621,3 +621,7 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .vid-sound .on { display: none; }
 .vid-sound[aria-pressed="true"] .on { display: inline; }
 .vid-sound[aria-pressed="true"] .off { display: none; }
+@media (max-width: 900px) {
+  .grads-center.grads-full .track { grid-auto-columns: 66vw; padding-inline: calc((100% - 66vw) / 2); }
+  .grads-center .slide { scroll-snap-align: center; }
+}
