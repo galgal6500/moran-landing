@@ -678,3 +678,9 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 @media (max-width: 900px) { .why-carousel .track { grid-auto-columns: 90%; } .why-slide { padding: 26px 14px 22px; } }
 .kit-list li.kit-cert { grid-column: 1 / -1; justify-content: center; border-bottom: 0; color: var(--gold-light); font-weight: 600; }
 .kit-dark .kit-bg::after { background: linear-gradient(180deg, rgba(40,30,22,.6) 0%, rgba(40,30,22,.76) 45%, rgba(40,30,22,.86) 100%); }
+.kit-dark .kit-list li { padding: 8px 0; }
+.kit-dark .kit-list li.kit-cert { padding-top: 14px; }
+@media (max-width: 600px) { .kit-dark .kit-list li { font-size: 14px; } .kit-dark .kit-list svg { flex-basis: 30px; width: 30px; height: 30px; } }
+.kit-dark { padding: 62px 0 52px; }
+.kit-dark .kit-list li { padding: 6px 0; }
+.kit-dark .kit-intro { margin-bottom: 22px; }
