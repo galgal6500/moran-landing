@@ -634,5 +634,5 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .tl-label { display: block; font-size: 13px; letter-spacing: .25em; color: var(--taupe); margin: 10px 0 4px; }
 .tl-title { font-size: 26px; margin: 0 0 16px; color: var(--dark); }
 .tl-photo { border-radius: 4px 40px 4px 40px; overflow: hidden; margin-bottom: 18px; }
-.tl-photo img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
+.tl-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
 .tl-item p { color: var(--muted); line-height: 1.85; margin: 0 0 10px; }
