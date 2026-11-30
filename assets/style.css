@@ -599,7 +599,7 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 
 /* תמונות בראש דפי הקורסים */
 .course-photo .cp-blur { display: none; }
-.cc-photo img { object-position: 50% 6%; }
+.cc-photo img { object-position: 50% 40%; }
 .cm-photo img { object-position: 50% 30%; }
 .cr-photo img { object-position: 50% 50%; }
 .ca-photo img { object-position: 50% 32%; }
@@ -610,9 +610,3 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
   .course-photo img:not(.cp-blur) { position: relative; width: auto; max-width: 100%; height: 100%; object-fit: cover; aspect-ratio: 3 / 4; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
 }
 
-/* דף כל הקורסים: אותו גובה, תמונה מורחקת (כולה גלויה) גם במובייל */
-@media (max-width: 900px) {
-  .cc-photo { position: relative; background: #1E1E1E; display: flex; justify-content: center; }
-  .cc-photo .cp-blur { display: block; position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); object-fit: cover; filter: blur(30px) brightness(.55); }
-  .cc-photo img:not(.cp-blur) { position: relative; width: auto; max-width: 100%; height: 100%; object-fit: contain; }
-}
