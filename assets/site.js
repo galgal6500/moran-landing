@@ -110,6 +110,21 @@ document.querySelectorAll("[data-carousel]").forEach(c => {
   const step = () => (track.querySelector(".slide")?.offsetWidth || 300) + 20;
   c.querySelector(".prev")?.addEventListener("click", () => track.scrollBy({ left: step() }));
   c.querySelector(".next")?.addEventListener("click", () => track.scrollBy({ left: -step() }));
+  // ריצה אוטומטית הצידה (data-autoplay)
+  if (c.hasAttribute("data-autoplay")) {
+    const delay = parseInt(c.dataset.autoplay, 10) || 3000;
+    let pausedUntil = 0;
+    const pause = () => { pausedUntil = Date.now() + 6000; };
+    ["pointerdown", "touchstart", "wheel", "keydown"].forEach(ev => track.addEventListener(ev, pause, { passive: true }));
+    c.querySelectorAll(".car-btn").forEach(b => b.addEventListener("click", pause));
+    setInterval(() => {
+      if (Date.now() < pausedUntil || document.hidden) return;
+      if (document.documentElement.classList.contains("a11y-still") || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const atEnd = Math.abs(track.scrollLeft) + track.clientWidth >= track.scrollWidth - 8;
+      if (atEnd) track.scrollTo({ left: 0, behavior: "smooth" });
+      else track.scrollBy({ left: -step(), behavior: "smooth" });
+    }, delay);
+  }
 });
 
 // ===== תפריט נגישות =====
