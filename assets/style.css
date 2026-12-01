@@ -813,3 +813,6 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
   .welcome .lead { font-size: 15.5px; line-height: 1.6; max-width: none; }
   .welcome-sign { font-size: 18px; }
 }
+/* חתימה בכתב יד */
+@font-face { font-family: "Ephesis"; src: url("fonts/ephesis.woff2") format("woff2"); font-display: swap; }
+.tag-sig { font-family: "Ephesis", cursive; font-weight: 400; font-size: clamp(64px, 18vw, 110px); line-height: 1.1; color: #111; margin: 0 0 4px; letter-spacing: 0; }
