@@ -836,3 +836,8 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .treat-bg .more { color: var(--gold-light) !important; }
 .treat-bg .icon { background: rgba(255,255,255,.18) !important; backdrop-filter: blur(4px); }
 @media (max-width: 600px) { .treat-grid .card.treat-bg { min-height: 230px; display: flex; flex-direction: column; justify-content: flex-end; } }
+/* דף כל הקורסים: כרטיסים על תמונת הקורס */
+.course-card.treat-bg { background: #2a211a; }
+.course-card.treat-bg .eyebrow { color: var(--gold-light) !important; }
+.course-card.treat-bg h3, .course-card.treat-bg h2 { color: #fff !important; }
+.course-card.treat-bg .link, .course-card.treat-bg .more, .course-card.treat-bg span:last-child { color: var(--gold-light) !important; }
