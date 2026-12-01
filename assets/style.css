@@ -308,7 +308,7 @@ a.card:hover { box-shadow: var(--shadow); border-color: var(--taupe); }
 @media (max-width: 900px) { .carousel .track { grid-auto-columns: 85%; } .car-btn { display: none; } }
 
 /* תפריט נגישות */
-.a11y-btn { position: fixed; top: 140px; left: 0; z-index: 70; width: 46px; height: 46px; border: 0; border-radius: 0 12px 12px 0; background: #1F5FBF; color: #fff; cursor: pointer; display: grid; place-items: center; box-shadow: var(--shadow); }
+.a11y-btn { position: fixed; top: 140px; left: 0; z-index: 70; width: 46px; height: 46px; border: 0; border-radius: 0 12px 12px 0; background: #111; color: #fff; cursor: pointer; display: grid; place-items: center; box-shadow: var(--shadow); }
 .a11y-btn svg { width: 28px; height: 28px; }
 .a11y-panel { position: fixed; top: 140px; left: 52px; z-index: 71; width: 260px; background: #fff; border-radius: 14px; box-shadow: 0 16px 40px rgba(0,0,0,.18); padding: 16px; display: none; }
 .a11y-panel.open { display: block; }
