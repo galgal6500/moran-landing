@@ -189,3 +189,18 @@ document.querySelectorAll(".video-slide").forEach(fig => {
   document.addEventListener("keydown", e => { if (e.key === "Escape") panel.classList.remove("open"); });
   apply();
 })();
+
+// דף הבית: כותרת שקופה על הסרטון, הופכת ללבנה בגלילה או כשהתפריט פתוח
+if (document.body.classList.contains("home")) {
+  const hdr = document.querySelector(".header");
+  const hero = document.querySelector(".hero-full");
+  const upd = () => {
+    const past = hero ? window.scrollY > hero.offsetTop + hero.offsetHeight - 120 : window.scrollY > 400;
+    const menuOpen = document.querySelector(".nav.open");
+    hdr.classList.toggle("solid", !!(past || menuOpen));
+    hdr.classList.toggle("stuck", past);
+  };
+  window.addEventListener("scroll", upd, { passive: true });
+  document.querySelector(".burger")?.addEventListener("click", () => setTimeout(upd, 0));
+  upd();
+}

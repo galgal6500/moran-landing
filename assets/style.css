@@ -778,3 +778,21 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .shop-pickup { font-size: 12px !important; padding: 4px 12px !important; }
 /* הסתרת כפתור ה-▶ של האייפון בסרטוני רקע */
 .hero-video::-webkit-media-controls, .hero-extra::-webkit-media-controls, .hero-video::-webkit-media-controls-start-playback-button, .hero-extra::-webkit-media-controls-start-playback-button { display: none !important; -webkit-appearance: none; }
+
+/* דף הבית: הכותרת יושבת ישירות על הסרטון */
+.logo-img .logo-light { display: none; }
+.home .header { position: absolute; left: 0; right: 0; top: auto; background: transparent; border-bottom: 0; color: #fff; transition: background .3s, box-shadow .3s; }
+.home .header:not(.solid) .logo-dark { display: none; }
+.home .header:not(.solid) .logo-light { display: block; }
+.home .header:not(.solid) .burger { color: #fff; }
+.home .header:not(.solid) .social a { color: #fff; border-color: rgba(255,255,255,.55); background: transparent; }
+.home .header:not(.solid) .nav > a, .home .header:not(.solid) .nav .dropdown > button { color: #fff; }
+.home .header:not(.solid) .header-cta .btn { background: rgba(255,255,255,.18); color: #fff; border-color: rgba(255,255,255,.5); }
+.home .header:not(.solid) { background: linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,0)); }
+.home .header.solid { background: rgba(255,255,255,.97); color: var(--dark); box-shadow: 0 2px 14px rgba(0,0,0,.06); }
+.home .header.stuck { position: fixed; top: 0; animation: hdrIn .3s ease; }
+@keyframes hdrIn { from { transform: translateY(-100%); } to { transform: none; } }
+@media (min-width: 900px) { .home .hero-full { padding-top: 190px; } }
+.header .logo-img img.logo-light { display: none !important; }
+.home .header:not(.solid) .logo-img img.logo-dark { display: none !important; }
+.home .header:not(.solid) .logo-img img.logo-light { display: block !important; }
