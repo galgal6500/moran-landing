@@ -819,3 +819,6 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 /* דף הבית: תמונת מורן בין הפתיחה לטיפולים */
 .home-portrait { max-width: 760px; margin: 0 auto; }
 .home-portrait img { display: block; width: 100%; height: auto; }
+/* כפתורי הפתיחה: קו לבן ומרכז שקוף */
+.hero-actions .btn { background: transparent !important; color: #fff !important; border: 1.5px solid #fff !important; box-shadow: none !important; }
+.hero-actions .btn:hover { background: rgba(255,255,255,.15) !important; }
