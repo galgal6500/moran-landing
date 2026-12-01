@@ -825,3 +825,14 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 /* ברוכה הבאה – גדול יותר, בשתי שורות */
 .welcome-hi.tag-big { white-space: normal; font-size: clamp(28px, 8vw, 46px); line-height: 1.25; }
 .welcome-hi.tag-big em { display: block; }
+
+/* דף הבית: כרטיסי טיפולים על תמונת הטיפול */
+.treat-bg { position: relative; overflow: hidden; color: #fff; border: 0 !important; isolation: isolate; }
+.treat-bg::before { content: ""; position: absolute; inset: 0; background: var(--bg) center 35% / cover no-repeat; z-index: -2; transition: transform .6s; }
+.treat-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(25,18,12,.45), rgba(25,18,12,.72)); z-index: -1; }
+.treat-bg:hover::before { transform: scale(1.04); }
+.treat-bg h3 { color: #fff !important; }
+.treat-bg p { color: rgba(255,255,255,.9) !important; }
+.treat-bg .more { color: var(--gold-light) !important; }
+.treat-bg .icon { background: rgba(255,255,255,.18) !important; backdrop-filter: blur(4px); }
+@media (max-width: 600px) { .treat-grid .card.treat-bg { min-height: 230px; display: flex; flex-direction: column; justify-content: flex-end; } }
