@@ -799,3 +799,4 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .home .header:not(.solid) { backdrop-filter: none; -webkit-backdrop-filter: none; background: transparent; }
 .home .header:not(.solid) .logo-img img.logo-light { filter: drop-shadow(0 1px 6px rgba(0,0,0,.35)); }
 @media (max-width: 900px) { .home .video-toggle { top: auto !important; bottom: 18px !important; right: 18px !important; left: auto !important; } }
+.home .video-toggle { display: none !important; }
