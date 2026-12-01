@@ -800,3 +800,6 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .home .header:not(.solid) .logo-img img.logo-light { filter: drop-shadow(0 1px 6px rgba(0,0,0,.35)); }
 @media (max-width: 900px) { .home .video-toggle { top: auto !important; bottom: 18px !important; right: 18px !important; left: auto !important; } }
 .home .video-toggle { display: none !important; }
+/* פס עליון דק יותר */
+.topbar { font-size: 11.5px; }
+.marquee { padding: 4px 0; }
