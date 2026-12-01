@@ -822,3 +822,6 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 /* כפתורי הפתיחה: קו לבן ומרכז שקוף */
 .hero-actions .btn { background: transparent !important; color: #fff !important; border: 1.5px solid #fff !important; box-shadow: none !important; }
 .hero-actions .btn:hover { background: rgba(255,255,255,.15) !important; }
+/* ברוכה הבאה – גדול יותר, בשתי שורות */
+.welcome-hi.tag-big { white-space: normal; font-size: clamp(28px, 8vw, 46px); line-height: 1.25; }
+.welcome-hi.tag-big em { display: block; }
