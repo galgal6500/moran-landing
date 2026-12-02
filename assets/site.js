@@ -125,7 +125,13 @@ document.querySelectorAll("[data-carousel]").forEach(c => {
     const pause = () => { pausedUntil = Date.now() + 6000; };
     ["pointerdown", "touchstart", "wheel", "keydown"].forEach(ev => track.addEventListener(ev, pause, { passive: true }));
     c.querySelectorAll(".car-btn").forEach(b => b.addEventListener("click", pause));
+    // זז רק כשהקרוסלה מול העיניים, ומחכה רגע אחרי שהיא מופיעה
+    let visibleSince = 0;
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(es => es.forEach(e => { visibleSince = e.isIntersecting ? Date.now() : 0; }), { threshold: 0.5 }).observe(c);
+    } else visibleSince = 1;
     setInterval(() => {
+      if (!visibleSince || Date.now() - visibleSince < delay - 50) return;
       if (Date.now() < pausedUntil || document.hidden || c.dataset.hold) return;
       if (document.documentElement.classList.contains("a11y-still") || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
       const atEnd = Math.abs(track.scrollLeft) + track.clientWidth >= track.scrollWidth - 8;
