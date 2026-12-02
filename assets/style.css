@@ -1035,8 +1035,3 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .home .hero-actions .btn { padding: 6px 18px; font-size: 13.5px; }
 .home .hero-actions { min-height: 48px; align-items: center; }
 @media (min-width: 601px) { .home .hero-actions { min-height: 50px; } }
-/* דף הבית: כל הטקסט והכפתור נכנסים ביחד, בעדינות */
-@keyframes heroIn { from { opacity: 0; transform: translateY(10px); filter: blur(3px); } to { opacity: 1; transform: none; filter: none; } }
-.home .hero-content > *, .home .hero-content h1, .home .hero-content .eyebrow { animation: heroIn .9s cubic-bezier(.25,.7,.25,1) .25s both; }
-@media (prefers-reduced-motion: reduce) { .home .hero-content > * { animation: none !important; } }
-.a11y-still .home .hero-content > * { animation: none !important; }
