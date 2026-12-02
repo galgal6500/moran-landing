@@ -941,3 +941,5 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .wa-float svg { width: 58px; height: 58px; overflow: visible; }
 .wa-float .wa-bubble { fill: #25D366; stroke: #fff; stroke-width: 1.6; stroke-linejoin: round; }
 .wa-float .wa-phone { fill: #fff; }
+.home .hero-actions .btn { padding: 11px 26px; font-size: 15.5px; border-width: 1.2px !important; }
+@media (max-width: 600px) { .home .hero-actions .btn { padding: 10px 22px; font-size: 15px; } }
