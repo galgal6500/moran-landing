@@ -1032,3 +1032,6 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
   .footer .cols > div:not(:first-child) a { font-size: 14.5px; }
   .footer .cols > div a:has(.f-ic) span { white-space: nowrap; }
 }
+.home .hero-actions .btn { padding: 6px 18px; font-size: 13.5px; }
+.home .hero-actions { min-height: 48px; align-items: center; }
+@media (min-width: 601px) { .home .hero-actions { min-height: 50px; } }
