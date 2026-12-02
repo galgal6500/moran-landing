@@ -125,19 +125,23 @@ document.querySelectorAll("[data-carousel]").forEach(c => {
     const pause = () => { pausedUntil = Date.now() + 6000; };
     ["pointerdown", "touchstart", "wheel", "keydown"].forEach(ev => track.addEventListener(ev, pause, { passive: true }));
     c.querySelectorAll(".car-btn").forEach(b => b.addEventListener("click", pause));
-    // זז רק כשהקרוסלה מול העיניים, ומחכה רגע אחרי שהיא מופיעה
-    let visibleSince = 0;
-    if ("IntersectionObserver" in window) {
-      new IntersectionObserver(es => es.forEach(e => { visibleSince = e.isIntersecting ? Date.now() : 0; }), { threshold: 0.5 }).observe(c);
-    } else visibleSince = 1;
+    // זז רק כשהקרוסלה מול העיניים – הדפדוף הראשון מהר, ואז בקצב הרגיל
+    let visible = !("IntersectionObserver" in window), nextAt = Date.now() + 700;
+    if (!visible) {
+      new IntersectionObserver(es => es.forEach(e => {
+        visible = e.isIntersecting;
+        if (visible) nextAt = Date.now() + 700;
+      }), { threshold: 0.35 }).observe(c);
+    }
     setInterval(() => {
-      if (!visibleSince || Date.now() - visibleSince < delay - 50) return;
+      if (!visible || Date.now() < nextAt) return;
       if (Date.now() < pausedUntil || document.hidden || c.dataset.hold) return;
       if (document.documentElement.classList.contains("a11y-still") || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      nextAt = Date.now() + delay;
       const atEnd = Math.abs(track.scrollLeft) + track.clientWidth >= track.scrollWidth - 8;
       if (atEnd) track.scrollTo({ left: 0, behavior: "smooth" });
       else track.scrollBy({ left: -step(), behavior: "smooth" });
-    }, delay);
+    }, 150);
   }
 });
 
