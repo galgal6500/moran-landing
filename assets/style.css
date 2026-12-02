@@ -1012,3 +1012,23 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
   .cc-photo { overflow: hidden; }
   .cc-photo img:not(.cp-blur) { transform: scale(1.2); transform-origin: 50% 62%; }
 }
+
+/* פוטר במובייל: תפריט ויצירת קשר בשני טורים */
+@media (max-width: 900px) {
+  .footer .cols { grid-template-columns: 1fr 1fr; column-gap: 18px; }
+  .footer .cols > div:first-child { grid-column: 1 / -1; }
+  .footer .cols > div:not(:first-child) a { font-size: 15px; }
+}
+@media (max-width: 900px) {
+  .footer .cols { position: relative; padding-bottom: 112px; }
+  .footer .cols .footer-sub { position: absolute; left: 0; right: 0; bottom: 62px; margin: 0; text-align: center; }
+  .footer .cols .social-footer { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; justify-content: center; }
+}
+@media (max-width: 900px) { .footer .cols { padding-bottom: 100px; } .footer .cols .footer-sub { bottom: 50px; } }
+/* פוטר: אייקונים ליד פרטי הקשר */
+.footer a .f-ic { width: 15px; height: 15px; fill: currentColor; flex: 0 0 15px; opacity: .85; }
+.footer .cols > div a:has(.f-ic) { display: flex; align-items: center; justify-content: center; gap: 8px; }
+@media (max-width: 900px) {
+  .footer .cols > div:not(:first-child) a { font-size: 14.5px; }
+  .footer .cols > div a:has(.f-ic) span { white-space: nowrap; }
+}
