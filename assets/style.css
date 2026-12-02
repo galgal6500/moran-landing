@@ -1054,3 +1054,16 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .why-grid .why-card.on .why-icon { background: rgba(255,255,255,.14); color: #fff; }
 @media (prefers-reduced-motion: reduce) { .why-grid .why-card.on { transform: none; } }
 .why-grid .why-card { touch-action: manipulation; -webkit-user-select: none; user-select: none; }
+/* טופס לידים */
+.form .hp { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; opacity: 0; pointer-events: none; }
+.form .consent { display: flex; flex-direction: row; align-items: flex-start; gap: 10px; font-size: 14.5px; font-weight: 400; color: var(--muted); }
+.form .consent input { width: 20px; height: 20px; flex: 0 0 20px; margin: 2px 0 0; accent-color: var(--taupe-dark); }
+.form .consent a { color: var(--taupe-dark); text-decoration: underline; }
+.form-msg { min-height: 1em; margin: 0; font-size: 14.5px; }
+.form-msg.err { color: #A3352B; }
+.form-send { width: 100%; justify-content: center; }
+.form-wa { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; color: #0E7A40; font-size: 15px; text-decoration: none; padding: 6px 0; }
+.form-wa svg { width: 20px; height: 20px; }
+.form-done { text-align: center; padding: 24px 6px; }
+.form-done h3 { font-size: 26px; color: var(--taupe-dark); margin-bottom: 8px; }
+.form-done p { color: var(--muted); margin: 0; }

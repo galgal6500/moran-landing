@@ -92,20 +92,38 @@ document.querySelectorAll(".ba-grid figure img, .ba-carousel figure img, .review
   img.addEventListener("click", () => { lb.querySelector("img").src = img.src; lb.classList.add("open"); });
 });
 
-// טופס יצירת קשר – שולח את הפרטים כהודעת וואטסאפ מוכנה
+// טופס לידים – הפרטים נשלחים ונשמרים; אם השרת לא זמין, נפתחת הודעת וואטסאפ מוכנה כגיבוי
 const form = document.getElementById("contactForm");
 if (form) {
-  form.addEventListener("submit", e => {
+  const msg = form.querySelector(".form-msg");
+  const btn = form.querySelector(".form-send");
+  const waText = f => [
+    `היי מורן, אני ${f.get("name") || ""} 🌸`,
+    f.get("phone") ? `טלפון: ${f.get("phone")}` : "",
+    f.get("service") ? `מתעניינת ב: ${f.get("service")}` : "",
+    f.get("message") || "",
+  ].filter(Boolean).join("\n");
+  form.addEventListener("submit", async e => {
     e.preventDefault();
     const f = new FormData(form);
-    const lines = [
-      `היי מורן, אני ${f.get("name") || ""} 🌸`,
-      f.get("phone") ? `טלפון: ${f.get("phone")}` : "",
-      f.get("service") ? `מתעניינת ב: ${f.get("service")}` : "",
-      f.get("when") ? `מתי נוח לי: ${f.get("when")}` : "",
-      f.get("message") || "",
-    ].filter(Boolean);
-    window.open(waLink(lines.join("\n")), "_blank", "noopener");
+    msg.className = "form-msg";
+    if (!String(f.get("name") || "").trim()) { msg.textContent = "נא למלא שם"; msg.classList.add("err"); form.name.focus(); return; }
+    if (String(f.get("phone") || "").replace(/\D/g, "").length < 9) { msg.textContent = "נא למלא מספר טלפון תקין"; msg.classList.add("err"); form.phone.focus(); return; }
+    if (!form.consent.checked) { msg.textContent = "נא לאשר את מדיניות הפרטיות"; msg.classList.add("err"); form.consent.focus(); return; }
+    btn.disabled = true; btn.textContent = "שולחת…";
+    try {
+      const r = await fetch("/api/lead", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name: f.get("name"), phone: f.get("phone"), service: f.get("service"), message: f.get("message"), company: f.get("company"), page: location.pathname }) });
+      if (!r.ok) throw new Error(r.status);
+      form.innerHTML = '<div class="form-done"><h3>תודה! 🤍</h3><p>הפרטים התקבלו, ומורן תחזור אלייך בהקדם.</p></div>';
+      if (window.fbq) fbq("track", "Lead");
+      if (window.gtag) gtag("event", "generate_lead");
+    } catch (err) {
+      btn.disabled = false; btn.textContent = "שליחה";
+      msg.textContent = "לא הצלחנו לשלוח כרגע – פותחת לך הודעת וואטסאפ מוכנה.";
+      msg.classList.add("err");
+      window.open(waLink(waText(f)), "_blank", "noopener");
+    }
   });
 }
 
