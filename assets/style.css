@@ -896,3 +896,6 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .home .hero-content h1 { animation: heroTitle .8s cubic-bezier(.2,.7,.2,1) .15s both; }
 @media (prefers-reduced-motion: reduce) { .home .hero-content h1 { animation: none !important; } }
 .a11y-still .home .hero-content h1 { animation: none !important; }
+.home .hero-content .eyebrow { animation: heroTitle .7s cubic-bezier(.2,.7,.2,1) .75s both; }
+@media (prefers-reduced-motion: reduce) { .home .hero-content .eyebrow { animation: none !important; } }
+.a11y-still .home .hero-content .eyebrow { animation: none !important; }
