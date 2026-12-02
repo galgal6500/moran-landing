@@ -216,3 +216,19 @@ if (document.body.classList.contains("home")) {
   }), { rootMargin: "200px" });
   vids.forEach(v => io.observe(v));
 })();
+
+// למה ללמוד אצל מורן: כפתורים שבוחרים הסבר
+document.querySelectorAll(".why-tabs").forEach(box => {
+  const tabs = [...box.querySelectorAll(".why-tab")];
+  const show = t => {
+    tabs.forEach(x => { const on = x === t; x.classList.toggle("on", on); x.setAttribute("aria-selected", on ? "true" : "false"); x.tabIndex = on ? 0 : -1; box.querySelector("#" + x.getAttribute("aria-controls")).hidden = !on; });
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", () => show(t));
+    t.addEventListener("keydown", e => {
+      const d = e.key === "ArrowLeft" ? 1 : e.key === "ArrowRight" ? -1 : 0;
+      if (d) { e.preventDefault(); const n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); show(n); }
+    });
+  });
+  show(tabs[0]);
+});
