@@ -956,3 +956,12 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .shop-card .shop-btn:hover, .shop-card .shop-btn:active { background: var(--taupe); border-color: var(--taupe); color: #1a1a1a; }
 .cb-photo img { object-position: 50% 27%; }
 .about-video video { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; display: block; }
+/* הסיפור שלי – סרטון לאורך עם הטקסט עליו */
+.about-reel { position: relative; height: calc(100svh - 150px); min-height: 520px; max-height: 920px; overflow: hidden; background: #111; display: flex; align-items: flex-end; }
+.about-reel video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.about-reel::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,.55) 72%, rgba(0,0,0,.78) 100%); pointer-events: none; }
+.about-reel-text { position: relative; z-index: 2; width: 100%; max-width: 760px; margin: 0 auto; padding: 0 22px 34px; text-align: center; color: #fff; }
+.about-reel-text h1 { color: #fff; font-size: clamp(32px, 8.4vw, 54px); margin: 0 0 12px; }
+.about-reel-text h1 .gold { color: #E3CBB2; }
+.about-reel-text .lead { color: rgba(255,255,255,.92); font-size: clamp(15.5px, 4.1vw, 19px); line-height: 1.7; margin: 0 auto; }
+.about-reel-text h1 { font-size: clamp(28px, 7.4vw, 54px); white-space: nowrap; }
