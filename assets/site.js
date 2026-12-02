@@ -204,3 +204,15 @@ if (document.body.classList.contains("home")) {
   document.querySelector(".burger")?.addEventListener("click", () => setTimeout(upd, 0));
   upd();
 }
+
+// סרטונים בקרוסלה: נטענים ומתנגנים רק כשמגיעים אליהם
+(() => {
+  const vids = document.querySelectorAll("video[data-autoplay-inview]");
+  if (!vids.length) return;
+  const still = () => document.documentElement.classList.contains("a11y-still") || matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    const v = e.target;
+    if (e.isIntersecting && !still()) { v.play().catch(() => {}); } else if (!e.isIntersecting) v.pause();
+  }), { rootMargin: "200px" });
+  vids.forEach(v => io.observe(v));
+})();
