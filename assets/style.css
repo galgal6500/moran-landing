@@ -936,3 +936,8 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 @media (max-width: 900px) { .shop-card .shop-btn { padding: 7px 10px; font-size: 14.5px; } }
 .shop-card .shop-btn { background: var(--taupe); border-color: var(--taupe); color: #1a1a1a; }
 .shop-card .shop-btn:hover { background: var(--taupe-dark); border-color: var(--taupe-dark); color: #fff; }
+/* WhatsApp float – classic logo look */
+.wa-float { width: 58px; height: 58px; background: transparent; box-shadow: none; border-radius: 0; filter: drop-shadow(0 3px 6px rgba(0,0,0,.22)); }
+.wa-float svg { width: 58px; height: 58px; overflow: visible; }
+.wa-float .wa-bubble { fill: #25D366; stroke: #fff; stroke-width: 1.6; stroke-linejoin: round; }
+.wa-float .wa-phone { fill: #fff; }
