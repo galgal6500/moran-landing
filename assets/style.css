@@ -1044,3 +1044,4 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .car-dots { gap: 7px; }
 .car-dots button { width: 5px; height: 5px; }
 .car-dots button.on { width: 18px; }
+.section-alt .car-dots button:not(.on) { background: rgba(60,45,35,.28); }
