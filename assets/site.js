@@ -276,7 +276,10 @@ document.querySelectorAll(".why-grid").forEach(g => {
   const pick = c => cards.forEach(x => { const on = x === c; x.classList.toggle("on", on); x.setAttribute("aria-pressed", on); });
   cards.forEach(c => {
     c.setAttribute("role", "button"); c.tabIndex = 0;
-    c.addEventListener("click", () => pick(c));
+    // pointerup במקום click – ב־iOS הלחיצה הראשונה לפעמים "נבלעת"
+    let sx = 0, sy = 0;
+    c.addEventListener("pointerdown", e => { sx = e.clientX; sy = e.clientY; });
+    c.addEventListener("pointerup", e => { if (Math.abs(e.clientX - sx) < 10 && Math.abs(e.clientY - sy) < 10) pick(c); });
     c.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(c); } });
   });
   pick(cards[0]);

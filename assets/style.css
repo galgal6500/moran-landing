@@ -1053,3 +1053,4 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .why-grid .why-card.on p { color: rgba(255,255,255,.85); }
 .why-grid .why-card.on .why-icon { background: rgba(255,255,255,.14); color: #fff; }
 @media (prefers-reduced-motion: reduce) { .why-grid .why-card.on { transform: none; } }
+.why-grid .why-card { touch-action: manipulation; -webkit-user-select: none; user-select: none; }
