@@ -269,3 +269,15 @@ document.querySelectorAll(".reviews-carousel").forEach(c => {
   track.addEventListener("scroll", () => requestAnimationFrame(mark), { passive: true });
   window.addEventListener("resize", mark); mark();
 });
+
+// למה מורן: לחיצה על כרטיס מדגישה אותו
+document.querySelectorAll(".why-grid").forEach(g => {
+  const cards = [...g.querySelectorAll(".why-card")];
+  const pick = c => cards.forEach(x => { const on = x === c; x.classList.toggle("on", on); x.setAttribute("aria-pressed", on); });
+  cards.forEach(c => {
+    c.setAttribute("role", "button"); c.tabIndex = 0;
+    c.addEventListener("click", () => pick(c));
+    c.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(c); } });
+  });
+  pick(cards[0]);
+});

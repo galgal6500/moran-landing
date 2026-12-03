@@ -1045,3 +1045,11 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .car-dots button { width: 5px; height: 5px; }
 .car-dots button.on { width: 18px; }
 .section-alt .car-dots button:not(.on) { background: rgba(60,45,35,.28); }
+/* למה מורן: כרטיס נבחר נצבע ומוגדל */
+.why-grid .why-card { cursor: pointer; transition: transform .35s cubic-bezier(.2,.7,.2,1), background .35s ease, box-shadow .35s ease, border-color .35s ease; -webkit-tap-highlight-color: transparent; }
+.why-grid .why-card h3, .why-grid .why-card p, .why-grid .why-icon { transition: color .35s ease, background .35s ease; }
+.why-grid .why-card.on { background: #5E4A3B; border-color: #5E4A3B; transform: scale(1.035); box-shadow: 0 14px 34px rgba(60,40,25,.28); position: relative; z-index: 1; }
+.why-grid .why-card.on h3 { color: #fff; }
+.why-grid .why-card.on p { color: rgba(255,255,255,.85); }
+.why-grid .why-card.on .why-icon { background: rgba(255,255,255,.14); color: #fff; }
+@media (prefers-reduced-motion: reduce) { .why-grid .why-card.on { transform: none; } }
