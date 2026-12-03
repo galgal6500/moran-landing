@@ -242,3 +242,30 @@ document.querySelectorAll(".why-tabs").forEach(box => {
   });
   show(tabs[0]);
 });
+
+// נקודות מתחת לקרוסלת ההמלצות
+document.querySelectorAll(".reviews-carousel").forEach(c => {
+  const track = c.querySelector(".track");
+  const slides = [...track.querySelectorAll(".slide")];
+  if (slides.length < 2) return;
+  const dots = document.createElement("div");
+  dots.className = "car-dots";
+  dots.setAttribute("aria-hidden", "true");
+  slides.forEach((s, i) => {
+    const d = document.createElement("button");
+    d.type = "button"; d.tabIndex = -1;
+    d.addEventListener("click", () => {
+      const tr = track.getBoundingClientRect(), sr = s.getBoundingClientRect();
+      track.scrollBy({ left: (sr.right - tr.right), behavior: "smooth" });
+    });
+    dots.appendChild(d);
+  });
+  c.after(dots);
+  const mark = () => {
+    const tr = track.getBoundingClientRect(); let best = 0, bestD = Infinity;
+    slides.forEach((s, i) => { const d = Math.abs(s.getBoundingClientRect().right - tr.right); if (d < bestD) { bestD = d; best = i; } });
+    [...dots.children].forEach((d, i) => d.classList.toggle("on", i === best));
+  };
+  track.addEventListener("scroll", () => requestAnimationFrame(mark), { passive: true });
+  window.addEventListener("resize", mark); mark();
+});

@@ -1037,3 +1037,10 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 @media (min-width: 601px) { .home .hero-actions { min-height: 50px; } }
 .welcome-sub { color: var(--taupe-dark); font-size: clamp(15px, 3.9vw, 18px); font-weight: 500; letter-spacing: .3px; line-height: 1.6; margin: -4px auto 22px; max-width: 620px; }
 @media (max-width: 900px) { .home .hero-content p { font-size: 20px; letter-spacing: .3px; margin-top: -3px; margin-bottom: 22px; } }
+/* נקודות לקרוסלת ההמלצות */
+.car-dots { display: flex; justify-content: center; align-items: center; gap: 9px; margin-top: 18px; }
+.car-dots button { width: 7px; height: 7px; padding: 0; border: 0; border-radius: 99px; background: #CFC6BE; cursor: pointer; transition: width .3s ease, background .3s ease; }
+.car-dots button.on { width: 26px; background: var(--dark, #1a1a1a); }
+.car-dots { gap: 7px; }
+.car-dots button { width: 5px; height: 5px; }
+.car-dots button.on { width: 18px; }
