@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "moran-landing-chi.vercel.app" }],
+      "destination": "https://moranoded.co.il/:path*",
+      "permanent": true
+    }
+  ]
+}
