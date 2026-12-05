@@ -318,7 +318,7 @@ document.querySelectorAll(".why-grid").forEach(g => {
   bar.setAttribute("role", "dialog");
   bar.setAttribute("aria-label", "הודעת עוגיות");
   bar.innerHTML = '<p>האתר משתמש בעוגיות כדי למדוד כניסות ולשפר את החוויה. <a href="/privacy.html">פרטים נוספים</a></p>' +
-    '<div class="cookie-actions"><button type="button" class="cookie-yes">אישור</button><button type="button" class="cookie-no">רק הכרחיות</button></div>';
+    '<div class="cookie-actions"><button type="button" class="cookie-yes">אישור</button><button type="button" class="cookie-no">לא עכשיו</button></div>';
   const set = v => {
     try { localStorage.setItem("mo-consent", v); } catch (e) {}
     if (v === "yes" && window.gtag) gtag("consent", "update", { analytics_storage: "granted", ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted" });
