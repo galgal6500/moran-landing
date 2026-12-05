@@ -1067,3 +1067,10 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .form-done { text-align: center; padding: 24px 6px; }
 .form-done h3 { font-size: 26px; color: var(--taupe-dark); margin-bottom: 8px; }
 .form-done p { color: var(--muted); margin: 0; }
+/* כפתור וואטסאפ בטופס – נוכחות גבוהה יותר */
+.form-wa { position: relative; margin-top: 30px; padding: 14px 16px; border: 1.5px solid #25D366; border-radius: 999px; background: #F2FBF5; color: #0E7A40; font-size: 16px; font-weight: 500; }
+.form-wa::before { content: "או"; position: absolute; top: -26px; left: 50%; transform: translateX(-50%); font-size: 13px; color: var(--muted, #8a7f76); font-weight: 400; }
+.form-wa svg { width: 22px; height: 22px; color: #25D366; }
+.form-wa:hover { background: #25D366; color: #fff; }
+.form-wa:hover svg { color: #fff; }
+.form-wa { font-size: 15px; padding: 13px 10px; white-space: nowrap; gap: 7px; } .form-wa svg { width: 20px; height: 20px; flex: 0 0 20px; }
