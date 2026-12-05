@@ -16,6 +16,10 @@ document.querySelectorAll("[data-wa]").forEach(a => {
   a.href = waLink(a.getAttribute("data-wa"));
   a.target = "_blank";
   a.rel = "noopener";
+  a.addEventListener("click", () => {
+    if (window.gtag) gtag("event", "whatsapp_click", { link_text: (a.textContent || a.getAttribute("aria-label") || "").trim().slice(0, 60) });
+    if (window.fbq) fbq("track", "Contact");
+  });
 });
 
 // קישורים לרשתות חברתיות
@@ -302,3 +306,25 @@ document.querySelectorAll(".why-grid").forEach(g => {
   });
   pick(cards[0]);
 });
+
+
+// הודעת עוגיות – מופיעה פעם אחת; מדידה מופעלת רק אחרי אישור
+(function () {
+  let choice = null;
+  try { choice = localStorage.getItem("mo-consent"); } catch (e) {}
+  if (choice) return;
+  const bar = document.createElement("div");
+  bar.className = "cookie-bar";
+  bar.setAttribute("role", "dialog");
+  bar.setAttribute("aria-label", "הודעת עוגיות");
+  bar.innerHTML = '<p>האתר משתמש בעוגיות כדי למדוד כניסות ולשפר את החוויה. <a href="/privacy.html">פרטים נוספים</a></p>' +
+    '<div class="cookie-actions"><button type="button" class="cookie-yes">אישור</button><button type="button" class="cookie-no">רק הכרחיות</button></div>';
+  const set = v => {
+    try { localStorage.setItem("mo-consent", v); } catch (e) {}
+    if (v === "yes" && window.gtag) gtag("consent", "update", { analytics_storage: "granted", ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted" });
+    bar.remove();
+  };
+  bar.querySelector(".cookie-yes").addEventListener("click", () => set("yes"));
+  bar.querySelector(".cookie-no").addEventListener("click", () => set("no"));
+  document.body.appendChild(bar);
+})();

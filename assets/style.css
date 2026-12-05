@@ -1074,3 +1074,11 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .form-wa:hover { background: #25D366; color: #fff; }
 .form-wa:hover svg { color: #fff; }
 .form-wa { font-size: 15px; padding: 13px 10px; white-space: nowrap; gap: 7px; } .form-wa svg { width: 20px; height: 20px; flex: 0 0 20px; }
+/* הודעת עוגיות */
+.cookie-bar { position: fixed; z-index: 9999; left: 12px; right: 12px; bottom: 12px; max-width: 560px; margin: 0 auto; background: #fff; color: var(--dark, #1a1a1a); border: 1px solid #E7DED6; border-radius: 18px; box-shadow: 0 10px 30px rgba(40,25,15,.18); padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; font-size: 14px; line-height: 1.55; }
+.cookie-bar p { margin: 0; }
+.cookie-bar a { color: #8A6A52; text-decoration: underline; }
+.cookie-actions { display: flex; gap: 8px; }
+.cookie-actions button { flex: 1; border-radius: 999px; padding: 9px 12px; font: inherit; font-weight: 500; cursor: pointer; }
+.cookie-yes { background: var(--taupe, #B89C80); border: 1px solid var(--taupe, #B89C80); color: #1a1a1a; }
+.cookie-no { background: #fff; border: 1px solid #D8CCC1; color: #5c5048; }
