@@ -1,5 +1,6 @@
-// קבלת ליד מהטופס באתר: שליחת התראה בוואטסאפ למורן (CallMeBot) ושמירה בטבלת גוגל
-// משתני סביבה ב-Vercel: CALLMEBOT_PHONE, CALLMEBOT_APIKEY, SHEET_WEBHOOK_URL
+// קבלת ליד מהטופס באתר: התראה לטלגרם של מורן ושמירה בטבלת גוגל
+// משתני סביבה ב-Vercel: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, SHEET_WEBHOOK_URL
+// (אופציונלי, כגיבוי: CALLMEBOT_PHONE, CALLMEBOT_APIKEY)
 const clean = (v, n) => String(v || "").replace(/[\u0000-\u001f\u007f]/g, " ").trim().slice(0, n);
 
 module.exports = async (req, res) => {
@@ -19,12 +20,18 @@ module.exports = async (req, res) => {
   if (!lead.name || !/[0-9]{7,}/.test(lead.phone.replace(/\D/g, ""))) return res.status(400).json({ ok: false, error: "missing" });
 
   const tasks = [];
-  const { CALLMEBOT_PHONE, CALLMEBOT_APIKEY, SHEET_WEBHOOK_URL } = process.env;
+  const { CALLMEBOT_PHONE, CALLMEBOT_APIKEY, SHEET_WEBHOOK_URL, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID } = process.env;
+  const text = `🌸 ליד חדש מהאתר\nשם: ${lead.name}\nטלפון: ${lead.phone}` +
+    (lead.service ? `\nמתעניינת ב: ${lead.service}` : "") +
+    (lead.message ? `\nהודעה: ${lead.message}` : "") +
+    `\n\nלחזרה בוואטסאפ: https://wa.me/972${lead.phone.replace(/\D/g, "").replace(/^0/, "")}`;
+  if (TELEGRAM_BOT_TOKEN && TELEGRAM_CHAT_ID) {
+    tasks.push(fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`, {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ chat_id: TELEGRAM_CHAT_ID, text, disable_web_page_preview: true }),
+    }).then(r => { if (!r.ok) throw new Error("tg " + r.status); }));
+  }
   if (CALLMEBOT_PHONE && CALLMEBOT_APIKEY) {
-    const text = `🌸 ליד חדש מהאתר\nשם: ${lead.name}\nטלפון: ${lead.phone}` +
-      (lead.service ? `\nמתעניינת ב: ${lead.service}` : "") +
-      (lead.message ? `\nהודעה: ${lead.message}` : "") +
-      `\nhttps://wa.me/972${lead.phone.replace(/\D/g, "").replace(/^0/, "")}`;
     const url = `https://api.callmebot.com/whatsapp.php?phone=${encodeURIComponent(CALLMEBOT_PHONE)}&apikey=${encodeURIComponent(CALLMEBOT_APIKEY)}&text=${encodeURIComponent(text)}`;
     tasks.push(fetch(url).then(r => { if (!r.ok) throw new Error("wa " + r.status); }));
   }
