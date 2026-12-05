@@ -317,7 +317,7 @@ document.querySelectorAll(".why-grid").forEach(g => {
   bar.className = "cookie-bar";
   bar.setAttribute("role", "dialog");
   bar.setAttribute("aria-label", "הודעת עוגיות");
-  bar.innerHTML = '<p>האתר משתמש בעוגיות כדי למדוד כניסות ולשפר את החוויה. <a href="/privacy.html">פרטים נוספים</a></p>' +
+  bar.innerHTML = '<p>כדי לשפר את חוויית הגלישה ולהציג לך תוכן מותאם אישית, האתר משתמש בעוגיות (Cookies). <a href="/privacy.html">פרטים נוספים</a></p>' +
     '<div class="cookie-actions"><button type="button" class="cookie-yes">אישור</button><button type="button" class="cookie-no">לא עכשיו</button></div>';
   const set = v => {
     try { localStorage.setItem("mo-consent", v); } catch (e) {}
@@ -326,5 +326,5 @@ document.querySelectorAll(".why-grid").forEach(g => {
   };
   bar.querySelector(".cookie-yes").addEventListener("click", () => set("yes"));
   bar.querySelector(".cookie-no").addEventListener("click", () => set("no"));
-  setTimeout(() => { document.body.appendChild(bar); requestAnimationFrame(() => bar.classList.add("show")); }, 4000);
+  setTimeout(() => { document.body.appendChild(bar); requestAnimationFrame(() => bar.classList.add("show")); }, 2000);
 })();
