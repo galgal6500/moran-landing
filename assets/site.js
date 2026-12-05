@@ -326,5 +326,5 @@ document.querySelectorAll(".why-grid").forEach(g => {
   };
   bar.querySelector(".cookie-yes").addEventListener("click", () => set("yes"));
   bar.querySelector(".cookie-no").addEventListener("click", () => set("no"));
-  setTimeout(() => { document.body.appendChild(bar); requestAnimationFrame(() => bar.classList.add("show")); }, 2000);
+  setTimeout(() => { document.body.appendChild(bar); requestAnimationFrame(() => bar.classList.add("show")); }, 1500);
 })();
