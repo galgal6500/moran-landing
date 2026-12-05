@@ -1082,3 +1082,5 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 .cookie-actions button { flex: 1; border-radius: 999px; padding: 9px 12px; font: inherit; font-weight: 500; cursor: pointer; }
 .cookie-yes { background: var(--taupe, #B89C80); border: 1px solid var(--taupe, #B89C80); color: #1a1a1a; }
 .cookie-no { background: #fff; border: 1px solid #D8CCC1; color: #5c5048; }
+.cookie-bar { opacity: 0; transform: translateY(16px); transition: opacity .4s ease, transform .4s ease; }
+.cookie-bar.show { opacity: 1; transform: none; }
