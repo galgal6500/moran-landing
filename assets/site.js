@@ -322,6 +322,7 @@ document.querySelectorAll(".why-grid").forEach(g => {
   const set = v => {
     try { localStorage.setItem("mo-consent", v); } catch (e) {}
     if (v === "yes" && window.gtag) gtag("consent", "update", { analytics_storage: "granted", ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted" });
+    if (v === "yes" && window.fbq) fbq("consent", "grant");
     bar.remove();
   };
   bar.querySelector(".cookie-yes").addEventListener("click", () => set("yes"));
