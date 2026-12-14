@@ -11,9 +11,39 @@ function waLink(message) {
   return `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(message || "היי מורן, אשמח לקבוע תור 🌸")}`;
 }
 
-// כל קישור עם data-wa נפתח בוואטסאפ עם ההודעה שכתובה בו
+// ===== הודעת וואטסאפ מהאתר – לפי העמוד שממנו פונים =====
+// כל הודעה מהאתר מתחילה ב"הגעתי מהאתר", כדי שיהיה אפשר לספור כמה פניות הגיעו מהאתר
+const PAGE_TOPIC = {
+  "/courses": "הקורסים באקדמיה",
+  "/courses/brow-design": "קורס עיצוב ושיקום הגבה",
+  "/courses/microblading": "קורס המיקרובליידינג",
+  "/courses/remover": "קורס הרימובר",
+  "/courses/advanced": "ההשתלמות למקצועיות",
+  "/treatments/brow-design": "עיצוב גבות",
+  "/treatments/microblading": "מיקרובליידינג",
+  "/treatments/hyperrealism": "היפראליזם",
+  "/treatments/pigment-removal": "הסרת פיגמנט",
+  "/shop": "המוצרים בחנות",
+};
+function siteWaMessage(raw) {
+  const path = location.pathname.replace(/\.html$/, "").replace(/\/$/, "") || "/";
+  const topic = PAGE_TOPIC[path];
+  const t = (raw || "").replace(/\s*🌸\s*$/, "").trim();
+  // הודעה ספציפית (מוצר / טיפול / קורס) – רק מוסיפים "הגעתי מהאתר"
+  const m = t.match(/^היי מורן,\s*אשמח\s+(.+)$/);
+  if (m && /(להזמין|על |לעיצוב)/.test(m[1])) return `היי מורן, הגעתי מהאתר ואשמח ${m[1]} 🌸`;
+  const wantsTurn = /לקבוע תור/.test(t);
+  if (topic) {
+    const isCourse = path.startsWith("/courses");
+    if (wantsTurn && !isCourse && path !== "/shop") return `היי מורן, הגעתי מהאתר ואשמח לקבוע תור ל${topic} 🌸`;
+    return `היי מורן, הגעתי מהאתר ואשמח לפרטים על ${topic} 🌸`;
+  }
+  return wantsTurn ? "היי מורן, הגעתי מהאתר ואשמח לקבוע תור 🌸" : "היי מורן, הגעתי מהאתר ואשמח לפרטים 🌸";
+}
+
+// כל קישור עם data-wa נפתח בוואטסאפ עם הודעה לפי העמוד
 document.querySelectorAll("[data-wa]").forEach(a => {
-  a.href = waLink(a.getAttribute("data-wa"));
+  a.href = waLink(siteWaMessage(a.getAttribute("data-wa")));
   a.target = "_blank";
   a.rel = "noopener";
   a.addEventListener("click", () => {
@@ -102,7 +132,7 @@ if (form) {
   const msg = form.querySelector(".form-msg");
   const btn = form.querySelector(".form-send");
   const waText = f => [
-    `היי מורן, אני ${f.get("name") || ""} 🌸`,
+    `היי מורן, הגעתי מהאתר. אני ${f.get("name") || ""} 🌸`,
     f.get("phone") ? `טלפון: ${f.get("phone")}` : "",
     f.get("service") ? `מתעניינת ב: ${f.get("service")}` : "",
     f.get("message") || "",
