@@ -150,7 +150,10 @@ if (form) {
         body: JSON.stringify({ name: f.get("name"), phone: f.get("phone"), service: f.get("service"), message: f.get("message"), company: f.get("company"), page: location.pathname }) });
       if (!r.ok) throw new Error(r.status);
       form.innerHTML = '<div class="form-done"><h3>תודה! 🤍</h3><p>הפרטים התקבלו, ומורן תחזור אלייך בהקדם.</p></div>';
-      if (window.fbq) fbq("track", "Lead");
+      if (window.fbq) {
+        fbq("track", "Lead");
+        fbq("track", "Contact"); // האירוע שהקמפיין ב-Meta מחפש
+      }
       if (window.gtag) gtag("event", "generate_lead");
     } catch (err) {
       btn.disabled = false; btn.textContent = "שליחה";
@@ -347,15 +350,22 @@ document.querySelectorAll(".why-grid").forEach(g => {
   bar.className = "cookie-bar";
   bar.setAttribute("role", "dialog");
   bar.setAttribute("aria-label", "הודעת עוגיות");
-  bar.innerHTML = '<p>כדי לשפר את חוויית הגלישה ולהציג לך תוכן מותאם אישית, האתר משתמש בעוגיות (Cookies). <a href="/privacy.html">פרטים נוספים</a></p>' +
+  bar.innerHTML = '<p>אפשר להשתמש בעוגיות כדי לשפר את האתר ולמדוד את הפרסום שלנו? <a href="/privacy.html">פרטים נוספים</a></p>' +
     '<div class="cookie-actions"><button type="button" class="cookie-yes">אישור</button><button type="button" class="cookie-no">לא עכשיו</button></div>';
   const set = v => {
     try { localStorage.setItem("mo-consent", v); } catch (e) {}
     if (v === "yes" && window.gtag) gtag("consent", "update", { analytics_storage: "granted", ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted" });
     if (v === "yes" && window.fbq) fbq("consent", "grant");
     bar.remove();
+    document.documentElement.style.removeProperty("--cookie-h");
   };
   bar.querySelector(".cookie-yes").addEventListener("click", () => set("yes"));
   bar.querySelector(".cookie-no").addEventListener("click", () => set("no"));
-  setTimeout(() => { document.body.appendChild(bar); requestAnimationFrame(() => bar.classList.add("show")); }, 1500);
+  setTimeout(() => {
+    document.body.appendChild(bar);
+    // כפתור הוואטסאפ הצף עולה מעל ההודעה כדי שלא יוסתר
+    const fit = () => { if (bar.isConnected) document.documentElement.style.setProperty("--cookie-h", bar.offsetHeight + "px"); };
+    fit(); addEventListener("resize", fit);
+    requestAnimationFrame(() => bar.classList.add("show"));
+  }, 1500);
 })();

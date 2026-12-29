@@ -1088,3 +1088,20 @@ html.a11y-still .reveal { opacity: 1; transform: none; }
 /* עמוד הקורסים – פתיח האקדמיה פחות פרוס */
 .academy-welcome .lead{font-size:16px;line-height:1.55;margin:0 auto 10px}
 .academy-welcome .welcome-sub{margin-bottom:12px}
+
+/* הודעת עוגיות – פס נמוך בתחתית המסך (29.12.2026) */
+.cookie-bar { left: 0; right: 0; bottom: 0; max-width: none; margin: 0; border-radius: 16px 16px 0 0; border-width: 1px 0 0; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); gap: 8px; font-size: 13.5px; line-height: 1.45; box-shadow: 0 -6px 20px rgba(40,25,15,.12); }
+.cookie-actions button { padding: 7px 12px; }
+.cookie-actions button:focus-visible, .cookie-bar a:focus-visible { outline: 2px solid #5E4A3B; outline-offset: 2px; }
+.wa-float { transition: transform .2s, bottom .3s ease; }
+html[style*="--cookie-h"] .wa-float { bottom: calc(var(--cookie-h) + 12px); }
+@media (min-width: 700px) {
+  .cookie-bar { flex-direction: row; align-items: center; justify-content: center; gap: 18px; padding: 10px 24px; }
+  .cookie-bar p { max-width: 620px; }
+  .cookie-actions { flex: 0 0 auto; }
+  .cookie-actions button { flex: 0 0 auto; min-width: 104px; }
+}
+/* עמוד הקורסים – כפתורי פנייה מתחת לפתיח */
+.academy-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 22px; }
+.academy-cta .btn { padding: 11px 24px; font-size: 15px; }
+#contact { scroll-margin-top: 90px; }
